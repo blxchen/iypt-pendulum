@@ -24,7 +24,7 @@ phi_ddot = -(R/l) sin(phi) theta_dot² - (g/l) sin(phi) cos(theta)
 theta_ddot = (2l sin(phi)/R) phi_dot theta_dot - (g/R) sin(theta)
 ```
 
-The equations follow from the Euler–Lagrange equations and are integrated with fixed-step fourth-order Runge–Kutta at a substep no greater than 1/240 s. Optional damping adds `-2 gammaX phi_dot` and `-2 gammaY theta_dot`. The three rendered string lengths remain exact. The editable length ratio `S/l` is distinct from the frequency ratio `fx/fy`; changing it updates `S` and the resulting physical frequencies. The displayed `fx` and `fy` are small-angle reference frequencies; the analysis view estimates actual simulated frequencies from zero crossings. This model does not include junction mass, string stretch, slack or friction.
+The equations follow from the Euler–Lagrange equations and are integrated with fixed-step fourth-order Runge–Kutta at a substep no greater than 1/240 s. Optional damping adds `-2 gammaX phi_dot` and `-2 gammaY theta_dot`. The three rendered string lengths remain exact. The editable length ratio `S/l` is distinct from the frequency ratio `fx/fy`. Enter a decimal, `2:3`, or `2/3`; the entered notation is retained in CSV/ZIP exports; the upper length changes, and the lower length adjusts only when necessary to keep the support geometry valid. The changed lengths update the physical frequencies. The displayed `fx` and `fy` are small-angle reference frequencies; the analysis view estimates actual simulated frequencies from zero crossings. This model does not include junction mass, string stretch, slack or friction.
 
 ## Controls and data
 
